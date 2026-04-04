@@ -2,8 +2,8 @@
   "name": "saasable-ui-free",
   "version": "2.0.0",
   "author": {
-    "email": "phoenixcoded@gmail.com",
-    "name": "phoenixcoded"
+    "email": "fabian3117@frba.utn.edu.ar",
+    "name": "Federico Gonzalez"
   },
   "scripts": {
     "dev": "next dev",
