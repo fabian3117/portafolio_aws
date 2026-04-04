@@ -159,7 +159,6 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
                 <Box sx={{ pt: 0.5, pb: 0.75 }}></Box>
               </motion.div>
               <motion.div
-                sx={{ visibility: 'hidden' }}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

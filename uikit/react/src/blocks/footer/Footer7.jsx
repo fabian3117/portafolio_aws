@@ -113,18 +113,13 @@ const iconProps = { color: 'text.secondary' };
 const usefullLinks = [
   {
     icon: <SvgIcon name="tabler-brand-figma" {...iconProps} />,
-    title: 'Figma Version 1.1.0',
-    href: 'https://www.figma.com/community/file/1425095061180549847'
+    title: 'Linkedin',
+    href: 'https://www.linkedin.com/in/fabian3117'
   },
   {
     icon: <SvgIcon name="tabler-route" {...iconProps} />,
-    title: 'React Material UI v7',
-    href: 'https://mui.com/material-ui/getting-started'
-  },
-  {
-    icon: <SvgIcon name="tabler-sparkles" {...iconProps} />,
-    title: 'Documentation',
-    href: DOCS_URL
+    title: 'Github',
+    href: 'https://www.github.com/fabian3117'
   }
 ];
 
@@ -138,7 +133,7 @@ export default function Footer7() {
         {process.env.NEXT_PUBLIC_VERSION}
       </Typography>
       <Typography variant="body2" sx={{ maxWidth: { sm: 280 } }}>
-        Explore the different versions of our {branding.brandName} template.
+        Contactame para conocer mas
       </Typography>
     </Stack>
   );
@@ -158,7 +153,7 @@ export default function Footer7() {
           <Grid container spacing={{ xs: 4, md: 3 }}>
             <Grid size={{ xs: 12, md: 6 }}>
               <Stack direction={{ sm: 'row', md: 'column' }} sx={{ gap: 3, justifyContent: 'space-between', height: 1 }}>
-                {logoFollowContent}
+
                 <Stack sx={{ gap: { xs: 2, sm: 2.5, md: 3 } }}>
                   {usefullLinks.map((item, index) => (
                     <Stack direction="row" sx={{ gap: 1, alignItems: 'center' }} key={index}>
@@ -180,24 +175,10 @@ export default function Footer7() {
               </Stack>
             </Grid>
             <Grid size={{ xs: 12, md: 6 }}>
-              <Sitemap list={data} isMenuDesign />
+              {/*<Sitemap list={data} isMenuDesign />*/}
             </Grid>
           </Grid>
-          <GraphicsCard sx={{ borderRadius: { xs: 6, sm: 8 } }}>
-            <Stack
-              direction={{ sm: 'row' }}
-              sx={{
-                alignItems: 'center',
-                justifyContent: { xs: 'center', sm: 'space-between' },
-                gap: 1.5,
-                py: { xs: 2, sm: 1.5 },
-                px: { xs: 2, sm: 3 }
-              }}
-            >
-              <Copyright type={CopyrightType.TYPE3} />
-              <FollowUS heading={false} color="grey.100" />
-            </Stack>
-          </GraphicsCard>
+
         </Stack>
       </motion.div>
     </ContainerWrapper>

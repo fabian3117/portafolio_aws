@@ -21,6 +21,8 @@ import {
   pricing,
   testimonial
 } from './data';
+import App_flow from '@/components/App_flow';
+import BasicModal from '@/components/BasicModal';
 
 /***************************  PAGE - MAIN  ***************************/
 
@@ -28,6 +30,8 @@ export default function Main() {
 
   return (
     <>
+      {/*<App_flow />*/}
+<BasicModal />
       <Hero17 {...hero} />
       {/*<Feature20 {...feature20} />*/}
 
@@ -42,7 +46,7 @@ export default function Main() {
 
       <LazySection
         sections={[
-          { importFunc: () => import('@/blocks/feature').then((module) => ({ default: module.Feature18 })), props: feature18 },
+          { importFunc: () => import('@/blocks/feature').then((module) => ({ default: module.Feature18 })), props: feature18 }
           // { importFunc: () => import('@/blocks/feature').then((module) => ({ default: module.Feature21 })), props: feature21 },
           // { importFunc: () => import('@/blocks/cta').then((module) => ({ default: module.Cta4 })), props: cta4 }
         ]}
