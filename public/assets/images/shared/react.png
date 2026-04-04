@@ -1,0 +1,12 @@
+--2026-04-03 13:42:46--  https://cdn.simpleicons.org/react/61DAFB
+Cargado certificado CA '/etc/ssl/certs/ca-certificates.crt'
+Resolviendo cdn.simpleicons.org (cdn.simpleicons.org)... 2606:4700:3035::ac43:d892, 2606:4700:3032::6815:564b, 104.21.86.75, ...
+Conectando con cdn.simpleicons.org (cdn.simpleicons.org)[2606:4700:3035::ac43:d892]:443... conectado.
+Petición HTTP enviada, esperando respuesta... 200 OK
+Longitud: no especificado [image/svg+xml]
+Grabando a: ‘61DAFB’
+
+     0K ..                                                     34,1M=0s
+
+2026-04-03 13:42:48 (34,1 MB/s) - ‘61DAFB’ guardado [2941]
+
