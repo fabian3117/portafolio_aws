@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "author": {
     "email": "fabian3117@frba.utn.edu.ar",
-    "name": "Federico Gonzalez"
+    "name": "Fesderico Gonzalez"
   },
   "scripts": {
     "dev": "next dev",
