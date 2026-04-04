@@ -16,13 +16,16 @@ const linkProps = { target: '_blank', rel: 'noopener noreferrer' };
 /***************************  MEGAMENU 4 - FOOTER  ***************************/
 
 function FooterData() {
+  const text_footer="Explora mi experiencia en distintas areas.";
+  const text_footer_chip="Recomiendo ver Design system.";
+
   return (
     <Stack direction={{ sm: 'row' }} sx={{ gap: 1.5, justifyContent: 'space-between', alignItems: { xs: 'flex-start', sm: 'center' } }}>
       <Stack sx={{ gap: 1 }}>
         <Stack direction="row" sx={{ alignItems: 'center', gap: 1 }}>
-          <Typography variant="h5">Explore our range of landing demos tailored to suit your needs</Typography>
+          <Typography variant="h5">{text_footer}</Typography>
           <Chip
-            label="Featured"
+            label="Skils"
             size="small"
             slotProps={{ label: { sx: { pl: 1.25, pr: 1.5, py: 0.5, typography: 'caption', my: 0.2 } } }}
             sx={{ bgcolor: 'background.default', display: { xs: 'none', sm: 'inline-flex' } }}
@@ -37,9 +40,7 @@ function FooterData() {
             }
           />
         </Stack>
-        <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-          {branding.brandName} offers 200+ customizable blocks, empowering you to effortlessly design and build landing pages tailored to
-          your product or service needs.
+        <Typography variant="body2" sx={{ color: 'text.secondary' }}>Recomiendo revisar mi experiencia en sistemas de facturacion incluyendo cobro hasta presentacion oficial con ente gubernamental ARCA.
         </Typography>
       </Stack>
       <Button
@@ -49,7 +50,7 @@ function FooterData() {
         target="_blank"
         rel="noopener noreferrer"
       >
-        Buy Now
+        Contacto
       </Button>
     </Stack>
   );
@@ -58,61 +59,61 @@ function FooterData() {
 /***************************  NAVBAR - MEGAMENU LANDINGS  ***************************/
 
 export const landingMegamenu = {
-  id: 'landings',
-  title: 'Landings',
+  id: 'ssflandings',
+  title: 'ssLandings',
   megaMenu: {
     type: MegaMenuType.MEGAMENU4,
     popperOffsetX: 195,
-    toggleBtn: { children: 'Landings' },
+    toggleBtn: { children: 'Experiencia' },
     menuItems: [
       {
-        title: 'CRM',
+        title: 'Back End',
         theme: Themes.THEME_CRM,
         image: '/assets/images/mega-menu/crm-light.svg',
         status: 'Pro'
       },
       {
-        title: 'AI',
+        title: 'Front End',
         theme: Themes.THEME_AI,
         image: '/assets/images/mega-menu/ai-light.svg',
         status: 'Pro'
       },
       {
-        title: 'Crypto',
+        title: 'Cloud',
         theme: Themes.THEME_CRYPTO,
         image: '/assets/images/mega-menu/crypto-light.svg',
         status: 'Pro'
       },
       {
-        title: 'Hosting',
+        title: 'Design Systems',
         theme: Themes.THEME_HOSTING,
         image: '/assets/images/mega-menu/hosting-light.svg',
         status: 'Pro'
       },
-      {
-        title: 'PMS',
-        theme: Themes.THEME_PMS,
-        image: '/assets/images/mega-menu/pms-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'HRM',
-        theme: Themes.THEME_HRM,
-        image: '/assets/images/mega-menu/hrm-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'Plugin',
-        theme: Themes.THEME_PLUGIN,
-        image: '/assets/images/mega-menu/plugin-light.svg',
-        status: 'Pro'
-      },
-      {
-        title: 'LMS',
-        theme: Themes.THEME_LMS,
-        image: '/assets/images/mega-menu/lms-light.svg',
-        status: 'Pro'
-      }
+      // {
+      //   title: 'PMS',
+      //   theme: Themes.THEME_PMS,
+      //   image: '/assets/images/mega-menu/pms-light.svg',
+      //   status: 'Pro'
+      // },
+      // {
+      //   title: 'HRM',
+      //   theme: Themes.THEME_HRM,
+      //   image: '/assets/images/mega-menu/hrm-light.svg',
+      //   status: 'Pro'
+      // },
+      // {
+      //   title: 'Plugin',
+      //   theme: Themes.THEME_PLUGIN,
+      //   image: '/assets/images/mega-menu/plugin-light.svg',
+      //   status: 'Pro'
+      // },
+      // {
+      //   title: 'LMS',
+      //   theme: Themes.THEME_LMS,
+      //   image: '/assets/images/mega-menu/lms-light.svg',
+      //   status: 'Pro'
+      // }
     ],
     footerData: FooterData()
   }
@@ -126,7 +127,7 @@ function BannerData() {
       <Stack sx={{ gap: 1 }}>
         <Stack sx={{ alignItems: 'flex-start', gap: 1.5 }}>
           <Chip
-            label={`${branding.brandName} Admin Template`}
+            label={`Federico Gonzalez`}
             icon={
               <CardMedia
                 component="img"
@@ -140,14 +141,16 @@ function BannerData() {
             slotProps={{ label: { sx: { px: 1.5, py: 0.5, typography: 'subtitle2' } } }}
             sx={{ bgcolor: 'background.default', '& .MuiChip-icon': { ml: 1.25 } }}
           />
-          <Typography variant="h5">Stunning dashboards designed to meet your needs.</Typography>
+          <Typography variant="h5">Contactame para conocerme mas
+
+          </Typography>
         </Stack>
         <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-          Effortlessly manage your app’s backend with customizable admin dashboards that enhance productivity.
+          Espero te haya gustado este recorrido
         </Typography>
       </Stack>
-      <Button href={ADMIN_PATH} variant="contained" sx={{ minWidth: 92, px: { xs: 2 }, py: 1.25 }}>
-        View Dashboard
+      <Button  variant="contained" sx={{ minWidth: 92, px: { xs: 2 }, py: 1.25 }}>
+        PERSONA SALUDANDO
       </Button>
     </Stack>
   );
@@ -156,46 +159,46 @@ function BannerData() {
 /***************************  NAVBAR - MEGAMENU PAGES  ***************************/
 
 export const pagesMegamenu = {
-  id: 'pages',
-  title: 'Pages',
+  id: 'pagesd',
+  title: 'Pssages',
   megaMenu: {
     type: MegaMenuType.MEGAMENU5,
-    toggleBtn: { children: 'Pages' },
+    toggleBtn: { children: 'Contacto' },
     popperWidth: 860,
     menuItems: [
       {
         title: 'General',
         itemsList: [
-          { title: 'About', link: { href: 'https://stage.saasable.io/about', ...linkProps } },
-          { title: 'Career', status: 'Pro' },
-          { title: 'Privacy Policy', link: { href: PAGE_PATH.privacyPolicyPage, ...linkProps } },
-          { title: 'Contact Us', status: 'Pro' },
-          { title: 'FAQs', status: 'Pro' },
-          { title: 'Pricing', status: 'Pro' }
+          { title: 'Linkedin', link: { href: 'https://linkedin.com/in/fabian3117', ...linkProps } },
+          { title: 'CV', status: 'Pro' },
+          // { title: 'Privacy Policy', link: { href: PAGE_PATH.privacyPolicyPage, ...linkProps } },
+          // { title: 'Contact Us', status: 'Pro' },
+          // { title: 'FAQs', status: 'Pro' },
+          // { title: 'Pricing', status: 'Pro' }
         ]
       },
-      {
-        title: 'Maintenance',
-        itemsList: [
-          { title: 'Coming Soon', status: 'Pro' },
-          { title: 'Error 404', link: { href: PRIVIEW_PATH.error404, ...linkProps } },
-          { title: 'Error 500', link: { href: PRIVIEW_PATH.error500, ...linkProps } },
-          { title: 'Under Maintenance', status: 'Pro' }
-        ]
-      },
-      {
-        title: 'External',
-        itemsList: [
-          { title: 'Blog', link: { href: 'https://blog.saasable.io/', ...linkProps } },
-          { title: 'Documentation', link: { href: DOCS_URL, ...linkProps } },
-          { title: 'Support', link: { href: branding.company.socialLink.support, ...linkProps } },
-          {
-            title: 'Discord',
-            link: { href: branding.company.socialLink.discord, ...linkProps }
-          },
-          { title: 'Terms & Conditions', link: { href: 'https://mui.com/store/terms/', ...linkProps } }
-        ]
-      }
+      // {
+      //   title: 'Maintenance',
+      //   itemsList: [
+      //     { title: 'Coming Soon', status: 'Pro' },
+      //     { title: 'Error 404', link: { href: PRIVIEW_PATH.error404, ...linkProps } },
+      //     { title: 'Error 500', link: { href: PRIVIEW_PATH.error500, ...linkProps } },
+      //     { title: 'Under Maintenance', status: 'Pro' }
+      //   ]
+      // },
+      // {
+      //   title: 'External',
+      //   itemsList: [
+      //     { title: 'Blog', link: { href: 'https://blog.saasable.io/', ...linkProps } },
+      //     { title: 'Documentation', link: { href: DOCS_URL, ...linkProps } },
+      //     { title: 'Support', link: { href: branding.company.socialLink.support, ...linkProps } },
+      //     {
+      //       title: 'Discord',
+      //       link: { href: branding.company.socialLink.discord, ...linkProps }
+      //     },
+      //     { title: 'Terms & Conditions', link: { href: 'https://mui.com/store/terms/', ...linkProps } }
+      //   ]
+      // }
     ],
     bannerData: <BannerData />
   }

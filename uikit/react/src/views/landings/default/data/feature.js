@@ -72,40 +72,42 @@ export const feature5 = {
 };
 
 export const feature20 = {
-  heading: 'Comprehensive UI Kit Tailored to your Need',
+  heading: 'Skills ',
   caption: 'Ready to transform your SaaS designs with one powerful UI Kit?',
-  actionBtn: { children: 'Buy Now', href: BUY_NOW_URL, ...linkProps },
+  actionBtn: { children: 'ssBuy Now', href: BUY_NOW_URL, ...linkProps },
   secondaryBtn: { children: 'Explore Blocks', href: SECTION_PATH },
   features: [
     {
       icon: 'tabler-accessible',
-      title: 'WCAG Compliant',
-      content: 'Ensure accessibility with WCAG compliant design for browsing.'
+      title: 'Java',
+      content: 'Realice proyectos en java con framework SpringBoot utilizando Grpc - Kafka - Api Rest - SOAP.'
     },
     {
       icon: 'tabler-brand-google',
-      title: 'SEO Friendly',
-      content: 'Boost visibility with SEO-friendly features for better search rankings.'
+      title: 'Python',
+      content:
+        'Realize mantenimiento y correxiones en sistemas backend montados en python donde se gestionaban Recurrencias en cobros. Altas de clientes asi como bajas..'
     },
     {
       icon: 'tabler-stack-2',
-      title: 'MUI Components',
-      content: 'Customize Material 3 design MUI components for enhanced aesthetics.'
+      title: 'React',
+      content:
+        'Participe en desarrolo de CRM siguendo patron atomico en sistema de micro-front mientras se realizaban correciones de sistema front monolitico.'
     },
     {
       icon: 'tabler-rocket',
-      title: 'High Performance UI',
-      content: 'Adjust content layout for visual coherence on various screen sizes.'
+      title: 'Mongo | Possgrest',
+      content: 'Utilizaba dichos motores de db para los distintos programas en funcion de la necesidad y el proovedor externo'
     },
     {
       icon: 'tabler-help',
-      title: 'Detailed Documentation',
-      content: 'Access comprehensive documentation for easy guidance on platform usage.'
+      title: 'Testing',
+      content: 'Realize Testing unitario en Front / Back asi como flujos de endToEnd con motores como PlayWright.'
     },
     {
       icon: 'tabler-refresh',
-      title: 'Regular Updates',
-      content: 'Receive consistent updates to keep the platform secure and up-to-date with the latest features.'
+      title: 'Documentaciones',
+      content: 'Para documentaciones utilizo UML tanto nivel clase como secuencial. Swagger para endpoint y siguendo estandar de StringDoc para la documentaciones de codigo..'
     }
   ]
 };
@@ -262,68 +264,91 @@ export const feature23 = {
 };
 
 export const feature18 = {
-  heading: 'Powerful Admin Interface',
-  caption: 'Manage data, users, and workflows effortlessly with intuitive, customizable admin controls and features.',
+  heading: 'Mira las skils',
+  caption: 'Ve mis comentarios en distintas tecnologias donde trabaje.',
   topics: [
     {
       icon: 'tabler-sparkles',
-      title: 'Material UI Powered',
-      title2: 'Leverage Power of Material UI Components',
-      description: 'The power and flexibility of Material UI components in admin template',
+      title: 'Java Springboot',
+      title2: 'Creacion de microservicios para un CRM',
+      description:
+        'Utilizando java participe del desarrollo de un CRM distribuido. ' +
+        'Participando desde los requerimientos tecnicos, funcionales. ' +
+        'Hasta la puesta en marcha de los mismos.\n\r ' +
+        'Entre los mas destacable fue realizacion de adapter de pagos con escalabilidad para distintos SDK asi como integracion SOAP con el servicio de ARCA, Los mismos contaron con integracion de Kafka  (MSK AWS), Grpc ,Documentacion utilizando StringDoc , Swagger.Testing.' +
+        'Modificacion de parametros de la JVM para ajustar el heap a los requerimientos de kafka',
       image: '/assets/images/graphics/default/admin-dashboard.png',
       list: [
-        { primary: 'Next.js JavaScript/TypeScript' },
-        { primary: 'Customizable Themes' },
-        { primary: 'Rich Form and Table Components' },
-        { primary: 'Responsive Grid System' }
+        { primary: 'Java' },
+        { primary: 'Programacion distribuida' },
+        { primary: 'Springboot' },
+        { primary: 'Spring Security' },
+        { primary: 'Spring Web Services' },
+        { primary: 'Test Container' },
+        { primary: 'MSK Kafka AWS' },
+        { primary: 'EC2' },
+        { primary: 'Reddis' },
+        { primary: 'Patrones de disenio' },
+        { primary: 'Politicas de retencion, Politicas de reintentos' },
+        { primary: 'JAX XML' },
+        { primary: 'Configuracion de orden de beans' },
+        { primary: 'Pagos con configuraciones sincronicas' },
+        { primary: 'MongoDb | Postgres' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      actionBtn: { children: 'Ver comentarios', href: ADMIN_PATH, ...linkProps }
+      // actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
     },
     {
       icon: 'tabler-palette',
-      title: 'Customizable Themes',
-      title2: 'Flexible Theming Options',
-      description: 'Tailor themes effortlessly with MUI 7 robust theming system.',
+      title: 'Python',
+      title2: 'Mantenimiento de sistemas existentes',
+      description:
+        'Me desembolvi manteniendo sistemas existentes en python donde tenian la criticidad de ser servicios de recurrencias, Fiscales, Flujo de clientes. Realizando fix de fallos producto de deuda tecnica asi como actualizaciones de librerias en casos concretos.',
       image: '/assets/images/graphics/default/admin-dashboard-2.png',
       list: [
-        { primary: 'Easy options for Theming' },
-        { primary: 'Layout Options' },
-        { primary: 'Color Presets tailored to your Web Apps' },
-        { primary: 'Consistency in Design' }
+        { primary: 'Flask' },
+        { primary: 'Unicorn' },
+        { primary: 'MongoDB | Posgress' },
+        { primary: 'Integracion con terceros' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      // actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
+      // actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
     },
     {
       icon: 'tabler-rocket',
-      title: 'Faster Development',
-      title2: 'Rapid Development',
-      description: 'Launch projects quicker with pre-built layouts and components.',
+      title: 'React',
+      title2: 'Fix a sistema monolitico y desarrollo de CRM segun microfronts',
+      description: 'En esta area me desembolvi por un lado manteniendo un sistema monolitico en React Admin, Mientras realizabamos el desarrollo y migracion a un sistema distribuido de MicroFronts desarrollado siguendo patron Atomico.',
       image: '/assets/images/graphics/default/admin-dashboard-3.png',
       list: [
-        { primary: 'Time Saving' },
-        { primary: 'Tested and Reliable' },
-        { primary: 'Customization Ready' },
-        { primary: 'Enhanced User Experience' }
+        { primary: 'React admin' },
+        { primary: 'Testing unitario Jest' },
+        { primary: 'Microfronts' },
+        { primary: 'Hook personalizados' },
+        { primary: 'Material UI' },
+        { primary: 'Optimizacion de rendimiento' },
+        { primary: 'Gestion de Roles y permisos' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      actionBtn: { children: 'Ver comentarios', href: ADMIN_PATH, ...linkProps },
+      // actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
     },
     {
       icon: 'tabler-scale',
-      title: 'Scalability',
-      title2: 'Build to Scale',
-      description: 'Easily scale your app with flexible, modular, and extensible templates.',
+      title: 'Cloud',
+      title2: 'Experiencia de dev en cloud.',
+      description: 'Si bien mi area es el desarrollo por distintas circunstancias realize tareas en Cloud de AWS. Configuracion de clouster MSK , Configuraciones en EC2 para conexion  clouster MSK bloqueado externamente por politicas de seguridad.' +
+        'Creacion de ApiGateway lamdas',
       image: '/assets/images/graphics/default/admin-dashboard.png',
       list: [
-        { primary: 'Modular Architecture' },
-        { primary: 'Performance Optimized' },
-        { primary: 'Extensible Codebase' },
-        { primary: 'Future Proof Design' }
+        { primary: 'IAM' },
+        { primary: 'MSK' },
+        { primary: 'ApiGateway' },
+        { primary: 'EC2' },
+        // { primary: 'Future Proof Design' },
+        // { primary: 'Future Proof Design' }
       ],
-      actionBtn: { children: 'View Dashboard', href: ADMIN_PATH, ...linkProps },
-      actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
+      actionBtn: { children: 'Ver comentarios', href: ADMIN_PATH, ...linkProps },
+      // actionBtn2: { children: 'Docs', href: DOCS_URL, ...linkProps }
     }
   ]
 };

@@ -67,19 +67,19 @@ const data = {
         { title: 'Error 404', link: { href: '/blocks/error404', target: '_blank' } }
       ]
     },
-    {
-      title: 'External',
-      itemsList: [
-        { title: 'Blog', link: { href: 'https://blog.saasable.io/', target: '_blank' } },
-        { title: 'Documentation', link: { href: DOCS_URL, target: '_blank' } },
-        { title: 'Support', link: { href: 'https://codedthemes.support-hub.io/', target: '_blank' } },
-        {
-          title: 'Discord',
-          link: { href: 'https://discord.com/invite/2WpeGsQH98', target: '_blank' }
-        },
-        { title: 'Terms & Conditions', link: { href: 'https://mui.com/store/terms/', target: '_blank' } }
-      ]
-    }
+    // {
+    //   title: 'External',
+    //   itemsList: [
+    //     { title: 'Blog', link: { href: 'https://blog.saasable.io/', target: '_blank' } },
+    //     { title: 'Documentation', link: { href: DOCS_URL, target: '_blank' } },
+    //     { title: 'Support', link: { href: 'https://codedthemes.support-hub.io/', target: '_blank' } },
+    //     {
+    //       title: 'Discord',
+    //       link: { href: 'https://discord.com/invite/2WpeGsQH98', target: '_blank' }
+    //     },
+    //     { title: 'Terms & Conditions', link: { href: 'https://mui.com/store/terms/', target: '_blank' } }
+    //   ]
+    // }
   ],
   bannerData: bannerData()
 };

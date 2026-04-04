@@ -84,10 +84,6 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
     const observer = new IntersectionObserver(handleIntersection, options);
     const videoElement = videoRef.current;
 
-    if (videoElement) {
-      observer.observe(videoElement);
-    }
-
     return () => {
       if (videoElement) {
         observer.unobserve(videoElement);
@@ -102,6 +98,7 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
           height: { xs: 592, sm: 738, md: 878 },
           position: 'absolute',
           top: 0,
+          visibility: 'invisible',
           left: 0,
           width: 1,
           zIndex: -1,
@@ -117,6 +114,7 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
             <Stack sx={{ alignItems: 'center', gap: 1.5 }}>
               <motion.div
                 initial={{ opacity: 0, scale: 0.6 }}
+                sx={{ visibility: 'hidden' }}
                 whileInView={{ opacity: 1, scale: [0.6, 1.15, 0.95, 1] }}
                 animate={{
                   boxShadow: [
@@ -140,8 +138,8 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
                   sx={{ bgcolor: 'grey.100' }}
                 />
               </motion.div>
-
               <motion.div
+                sx={{ visibility: 'hidden' }}
                 initial={{ opacity: 0, scale: 0.6 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
@@ -152,16 +150,16 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
                 </Typography>
               </motion.div>
               <motion.div
+                sx={{ visibility: 'hidden' }}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 1, delay: 0.2, ease: [0.215, 0.61, 0.355, 1] }}
               >
-                <Box sx={{ pt: 0.5, pb: 0.75 }}>
-                  <Wave />
-                </Box>
+                <Box sx={{ pt: 0.5, pb: 0.75 }}></Box>
               </motion.div>
               <motion.div
+                sx={{ visibility: 'hidden' }}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -209,32 +207,8 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
               </Stack>
             </Stack>
           </Box>
-          <motion.div
-            initial={{ opacity: 0, scale: 0.6 }}
-            whileInView={{ opacity: 1, scale: 0.9 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.9, delay: 0.3 }}
-            style={{ scale }}
-          >
-            <GraphicsCard sx={{ border: '5px solid', borderColor: 'grey.300' }}>
-              <video
-                playsInline
-                ref={videoRef}
-                width="100%"
-                height="100%"
-                style={{ display: 'flex', objectFit: 'cover' }}
-                preload="metadata"
-                autoPlay={false}
-                loop={true}
-                muted={true}
-                poster={videoThumbnail}
-              >
-                <source src={videoSrc} type="video/mp4" />
-              </video>
-            </GraphicsCard>
-          </motion.div>
         </Box>
-      </ContainerWrapper>
+       </ContainerWrapper>
     </>
   );
 }
