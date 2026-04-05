@@ -184,7 +184,7 @@ export default function App_flow() {
 
       <DialogActions>
         <Button onClick={() => setOpen(false)} variant="contained" color="primary">
-          Cerrar Vista
+          Cerrar Vissta
         </Button>
       </DialogActions>
     </Dialog>
