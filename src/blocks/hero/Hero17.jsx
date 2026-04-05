@@ -26,6 +26,7 @@ import { withAlpha } from '@/utils/colorUtils';
 
 // @assets
 import Wave from '@/images/graphics/Wave';
+import BasicModal from '@/components/BasicModal';
 
 // threshold - adjust threshold as needed
 const options = { root: null, rootMargin: '0px', threshold: 0.6 };
@@ -177,12 +178,7 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
                 whileHover={{ scale: 1.06 }}
               >
                 <ButtonAnimationWrapper>
-                  <Button
-                    color="primary"
-                    variant="contained"
-                    startIcon={<SvgIcon name="tabler-sparkles" size={16} stroke={3} color="background.default" />}
-                    {...primaryBtn}
-                  />
+                  <BasicModal />
                 </ButtonAnimationWrapper>
               </motion.div>
               <Stack direction="row" sx={{ gap: 1, flexWrap: 'wrap', justifyContent: 'center' }}>
@@ -207,7 +203,7 @@ export default function Hero17({ chip, headLine, captionLine, primaryBtn, videoS
             </Stack>
           </Box>
         </Box>
-       </ContainerWrapper>
+      </ContainerWrapper>
     </>
   );
 }

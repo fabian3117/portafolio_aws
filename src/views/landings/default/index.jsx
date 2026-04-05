@@ -31,7 +31,7 @@ export default function Main() {
   return (
     <>
       {/*<App_flow />*/}
-<BasicModal />
+
       <Hero17 {...hero} />
       {/*<Feature20 {...feature20} />*/}
 

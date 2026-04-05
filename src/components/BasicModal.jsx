@@ -3,9 +3,8 @@
 import React, { useState } from 'react';
 import { Button, Dialog, DialogTitle, DialogContent, DialogContentText, DialogActions } from '@mui/material';
 import App_flow from '@/components/App_flow';
-
 export default function BasicModal() {
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(false);
 
   const handleClickOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
@@ -16,19 +15,8 @@ export default function BasicModal() {
         Ver Roadmap
       </Button>
 
-      {/* MUI maneja el Portal internamente aquí */}
-      <Dialog open={open} onClose={handleClose} aria-labelledby="alert-dialog-title" aria-describedby="alert-dialog-description">
-        <DialogTitle id="alert-dialog-title">{'Explora mis experiencias'}</DialogTitle>
-        <DialogContent>
-            <App_flow />
-        </DialogContent>
-        <DialogActions>
-          <Button onClick={handleClose}>Cerrar</Button>
-          <Button onClick={handleClose} autoFocus>
-            Aceptar
-          </Button>
-        </DialogActions>
-      </Dialog>
+      {/* Pasamos 'open' y 'handleClose' correctamente */}
+      <App_flow is_open={open} handle_close={handleClose} />
     </div>
   );
 }
