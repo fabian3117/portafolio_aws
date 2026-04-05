@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useCallback, useMemo } from 'react';
-import { ReactFlow, applyNodeChanges, applyEdgeChanges, addEdge, Handle, Position, Background, Controls } from '@xyflow/react';
+import { ReactFlow, applyNodeChanges, applyEdgeChanges, Handle, Position, Background, Controls } from '@xyflow/react';
 import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Box } from '@mui/material';
 
 import '@xyflow/react/dist/style.css';
