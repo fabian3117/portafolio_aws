@@ -16,21 +16,21 @@ const LongTextNode = ({ data }) => {
         border: '1.5px solid #1a192b',
         boxShadow: '0 4px 10px rgba(0,0,0,0.1)',
         width: '280px',
-        fontSize: '13px',
+        fontSize: '9px',
         lineHeight: '1.4'
       }}
     >
       <Handle type="target" position={Position.Top} style={{ background: '#555' }} />
       <div style={{ whiteSpace: 'pre-wrap', wordBreak: 'break-word', color: '#333' }}>
-        <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 0.5 }}>
+        <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 0.5, fontSize: '9px' }}>
           {data.title || 'Descripción'}
         </Typography>
-        <Box sx={{ height: '1px', bgcolor: '#eee', mb: 1 }} />
+        <Box sx={{ height: '1px', bgcolor: '#eee', mb: 1, fontSize: '9px' }} />
         {data.label}
 
         <Box sx={{ height: '1px', bgcolor: '#eee', mb: 1 }} />
 
-        <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 0.5 }}>
+        <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 0.5, fontSize: '9px' }}>
           {data.desenlace || 'desenlace'}
         </Typography>
       </div>
@@ -72,7 +72,7 @@ const initialNodes = [
     type: 'textNode',
     position: { x: offset_x * 4, y: -50 }, // Ajustado un poco en Y para centrar visualmente
     data: {
-      title: 'Resumen de Configuración',
+      title: 'Resumen de Cloud',
       label:
         'Gestione permisos y roles en IAM para permitir la conexion con mi cluster MSK, Utilize una EC2 como proxy por problemas en las politicas de seguridad. Ademas de configurar un MSK Kafka para las pruebas iniciales conectandome al mismo atraves de CLI para pruebas',
       description: 'Detalles técnicos del flujo de Kafka.',
@@ -82,7 +82,7 @@ const initialNodes = [
   },
   {
     id: 'java_spring',
-    position: { x: offset_x * 0, y: offset_y },
+    position: { x: 0, y: offset_y * 2 },
     data: {
       label: 'Java Springboot',
       description: 'Desarrollo de Microservicios distribuidos con Java.'
@@ -91,7 +91,7 @@ const initialNodes = [
   },
   {
     id: 'grpc',
-    position: { x: offset_x, y: offset_y },
+    position: { x: 0, y: offset_y },
     data: {
       label: 'Grpc',
       description:
@@ -101,7 +101,7 @@ const initialNodes = [
   },
   {
     id: 'api_rest',
-    position: { x: offset_x * 3, y: offset_y },
+    position: { x: offset_x * 2, y: offset_y },
     data: {
       label: 'Api Rest',
       description:
@@ -111,7 +111,7 @@ const initialNodes = [
   },
   {
     id: 'soap',
-    position: { x: offset_x * 2, y: offset_y },
+    position: { x: offset_x * 1, y: offset_y },
     data: {
       label: 'SOAP',
       description:
@@ -122,7 +122,7 @@ const initialNodes = [
   {
     id: 'description_protocols',
     type: 'textNode',
-    position: { x: offset_x * 4, y: offset_y }, // Ajustado un poco en Y para centrar visualmente
+    position: { x: offset_x * 4, y: offset_y-30 }, // Ajustado un poco en Y para centrar visualmente
     data: {
       title: 'Resumen de Protocolos',
       desenlace:
@@ -130,6 +130,28 @@ const initialNodes = [
       label:
         'Realize investigaciones de mejor abordaje para los nuevos desarrollos, Asi como implementacion de los mismos teniendo en cuenta la criticidad de dichos MS. Fue un reto su comprension verificacion de errores y casos de uso. El mayor reto diria que fue SOAP por su verboso al inicio, Configuracion del JAX , Nivel de importancia puesto que es utilizado para interactuar con entes criticos como el gubernamental.',
       description: 'Detalles técnicos del flujo de Kafka.'
+    }
+  },
+  {
+    id: 'python',
+    position: { x: offset_x, y: offset_y * 2 },
+    data: {
+      label: 'Python',
+      description: 'Mantenimiento y fixeo de servicios en python.'
+    },
+    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
+  },
+  {
+    id: 'description_back',
+    type: 'textNode',
+    position: { x: offset_x * 4, y: offset_y*2 }, // Ajustado un poco en Y para centrar visualmente
+    data: {
+      title: 'Resumen de Back',
+      desenlace:
+        'Pero dichas experiencias dejaron un conocimiento invaluable cada fallo un nuevo aprendizaje. Como comprension de Orders Beans, Como se crean las clases java en precompilacion. Buenas practicas con miras en testing, Gestion de errores, Idempotencia y fallos al no conciderarla',
+      label:
+        'Realize investigaciones, Requerimientos tecnicos, Funcionales para implementaciones. Ajustes de JVM para optimizar utiilzacion de recursos conciderando ambiente de kubernetes. Analiziz de errores comunes fallas frecuentes. Hotfixs.',
+      description: ''
     }
   }
 ];
@@ -184,7 +206,7 @@ export default function App_flow() {
 
       <DialogActions>
         <Button onClick={() => setOpen(false)} variant="contained" color="primary">
-          Cerrar Vissta
+          Cerrar Vista
         </Button>
       </DialogActions>
     </Dialog>
