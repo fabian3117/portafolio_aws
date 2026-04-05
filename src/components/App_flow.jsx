@@ -2,211 +2,184 @@
 
 import { useState, useCallback, useMemo } from 'react';
 import { ReactFlow, applyNodeChanges, applyEdgeChanges, addEdge, Handle, Position, Background, Controls } from '@xyflow/react';
-import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Typography, Box } from '@mui/material';
+import { Dialog, DialogTitle, DialogContent, DialogActions, Button, Box } from '@mui/material';
+
 import '@xyflow/react/dist/style.css';
 
-// 1. Nodo Personalizado (Sin cambios en tu lógica, solo estilos limpios)
 const LongTextNode = ({ data }) => {
   return (
     <div
       style={{
-        padding: '12px',
-        borderRadius: '8px',
+        padding: '24px', // Más aire interno
+        borderRadius: '2px',
         background: '#fff',
-        border: '1.5px solid #1a192b',
-        boxShadow: '0 4px 10px rgba(0,0,0,0.1)',
-        width: '280px',
-        fontSize: '9px',
-        lineHeight: '1.4'
+        border: '1.5px solid #000',
+        width: '340px', // Un poco más ancha para mejor lectura
+        color: '#000',
+        boxShadow: '6px 6px 0px #000' // Sombra más marcada
       }}
     >
-      <Handle type="target" position={Position.Top} style={{ background: '#555' }} />
-      <div style={{ whiteSpace: 'pre-wrap', wordBreak: 'break-word', color: '#333' }}>
-        <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 0.5, fontSize: '9px' }}>
-          {data.title || 'Descripción'}
-        </Typography>
-        <Box sx={{ height: '1px', bgcolor: '#eee', mb: 1, fontSize: '9px' }} />
-        {data.label}
+      <Handle type="target" position={Position.Left} style={{ background: '#000', width: '8px', height: '8px' }} />
 
-        <Box sx={{ height: '1px', bgcolor: '#eee', mb: 1 }} />
-
-        <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 0.5, fontSize: '9px' }}>
-          {data.desenlace || 'desenlace'}
-        </Typography>
+      <div
+        style={{
+          fontSize: '10px',
+          fontWeight: '800',
+          marginBottom: '10px',
+          textTransform: 'uppercase',
+          letterSpacing: '1px',
+          color: '#666'
+        }}
+      >
+        {data.title}
       </div>
-      <Handle type="source" position={Position.Bottom} style={{ background: '#555' }} />
+
+      <div style={{ fontSize: '13px', lineHeight: '1.6', marginBottom: '16px' }}>{data.label}</div>
+
+      <div style={{ borderTop: '1px solid #000', paddingTop: '12px' }}>
+        <div style={{ fontSize: '9px', fontWeight: 'bold', marginBottom: '6px' }}>CONCLUSIÓN TÉCNICA:</div>
+        <div style={{ fontSize: '11px', fontStyle: 'italic', color: '#333', lineHeight: '1.4' }}>{data.desenlace}</div>
+      </div>
     </div>
   );
 };
 
-const offset_x = 120; // Aumentado un poco para mejor espaciado en pantalla grande
-const offset_y = 200;
+// Espaciado global aumentado
+const offset_x = 160;
+const offset_y = 180;
 
 const initialNodes = [
-  {
-    id: 'n1',
-    position: { x: 0, y: 0 },
-    data: { label: 'IAM', description: 'Identity and Access Management...' },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
-  {
-    id: 'n2',
-    position: { x: offset_x * 1, y: 0 },
-    data: { label: 'EC2', description: 'Servidores virtuales...' },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
-  {
-    id: 'n4',
-    position: { x: offset_x * 3, y: 0 },
-    data: { label: 'MSK', description: 'Managed Streaming for Apache Kafka.' },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
-  {
-    id: 'n3',
-    position: { x: offset_x * 2, y: 0 },
-    data: { label: 'Float manager', description: 'Gestión de flujos dinámicos.' },
-    style: { width: 100, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
+  // Fila 1: Cloud
+  { id: 'n1', position: { x: 0, y: 0 }, data: { label: 'IAM' }, className: 'tech-node' },
+  { id: 'n2', position: { x: offset_x, y: 0 }, data: { label: 'EC2' }, className: 'tech-node' },
+  { id: 'n3', position: { x: offset_x * 2, y: 0 }, data: { label: 'Float manager' }, className: 'tech-node' },
+  { id: 'n4', position: { x: offset_x * 3, y: 0 }, data: { label: 'MSK' }, className: 'tech-node' },
   {
     id: 'description',
     type: 'textNode',
-    position: { x: offset_x * 4, y: -50 }, // Ajustado un poco en Y para centrar visualmente
+    position: { x: offset_x * 4.5, y: -40 }, // Más alejado a la derecha
     data: {
-      title: 'Resumen de Cloud',
-      label:
-        'Gestione permisos y roles en IAM para permitir la conexion con mi cluster MSK, Utilize una EC2 como proxy por problemas en las politicas de seguridad. Ademas de configurar un MSK Kafka para las pruebas iniciales conectandome al mismo atraves de CLI para pruebas',
-      description: 'Detalles técnicos del flujo de Kafka.',
-      desenlace:
-        'Comprender de forma mas global el CI/CD , Como opera la nube y buenas cosas practicas a conciderar durante el desarrolo como importancia de logs mas verbosos para detectar que etapa de conexion fallaba en mi MSK.'
+      title: 'Infraestructura Cloud',
+      label: 'Configuración de permisos IAM y MSK Kafka. Implementación de EC2 como proxy para bypass de políticas de seguridad.',
+      desenlace: 'Visión global de CI/CD y monitoreo verboso en ambientes de nube.'
     }
   },
-  {
-    id: 'java_spring',
-    position: { x: 0, y: offset_y * 2 },
-    data: {
-      label: 'Java Springboot',
-      description: 'Desarrollo de Microservicios distribuidos con Java.'
-    },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
-  {
-    id: 'grpc',
-    position: { x: 0, y: offset_y },
-    data: {
-      label: 'Grpc',
-      description:
-        'Integracion de Microservicios comunicandose atraves de protocolo Grpc en sistema distribuido con distintos framework en distintos lenguajes.'
-    },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
-  {
-    id: 'api_rest',
-    position: { x: offset_x * 2, y: offset_y },
-    data: {
-      label: 'Api Rest',
-      description:
-        'Integracion de protocolo Rest para comunicacion entre front asi como entre Microservicios principalmente entre sistemas legacy y nuevos desarrollos.'
-    },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
-  {
-    id: 'soap',
-    position: { x: offset_x * 1, y: offset_y },
-    data: {
-      label: 'SOAP',
-      description:
-        'Integracion de SOAP para comunicacion con sistemas externos gubernamenteles como ARCA Facturacion electronica incluyendo gestion de CMS, PrivateKey, Certificados, JAX.'
-    },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
+
+  // Fila 2: Protocolos
+  { id: 'grpc', position: { x: 0, y: offset_y }, data: { label: 'gRPC' }, className: 'tech-node' },
+  { id: 'soap', position: { x: offset_x, y: offset_y }, data: { label: 'SOAP' }, className: 'tech-node' },
+  { id: 'api_rest', position: { x: offset_x * 2, y: offset_y }, data: { label: 'API REST' }, className: 'tech-node' },
   {
     id: 'description_protocols',
     type: 'textNode',
-    position: { x: offset_x * 4, y: offset_y-30 }, // Ajustado un poco en Y para centrar visualmente
+    position: { x: offset_x * 4.5, y: offset_y - 20 },
     data: {
-      title: 'Resumen de Protocolos',
-      desenlace:
-        'Pero dichas experiencias dejaron un conocimiento invaluable cada fallo un nuevo aprendizaje. Como comprension de Orders Beans, Como se crean las clases java en precompilacion. Gestion de errores, Idempotencia y fallos al no conciderarla',
-      label:
-        'Realize investigaciones de mejor abordaje para los nuevos desarrollos, Asi como implementacion de los mismos teniendo en cuenta la criticidad de dichos MS. Fue un reto su comprension verificacion de errores y casos de uso. El mayor reto diria que fue SOAP por su verboso al inicio, Configuracion del JAX , Nivel de importancia puesto que es utilizado para interactuar con entes criticos como el gubernamental.',
-      description: 'Detalles técnicos del flujo de Kafka.'
+      title: 'Protocolos de Comunicación',
+      label: 'Abordaje de sistemas distribuidos multi-lenguaje. Integración crítica con entes gubernamentales vía SOAP/JAX.',
+      desenlace: 'Dominio de precompilación Java y gestión de errores en sistemas legacy.'
     }
   },
-  {
-    id: 'python',
-    position: { x: offset_x, y: offset_y * 2 },
-    data: {
-      label: 'Python',
-      description: 'Mantenimiento y fixeo de servicios en python.'
-    },
-    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
-  },
+
+  // Fila 3: Backend
+  { id: 'java_spring', position: { x: 0, y: offset_y * 2 }, data: { label: 'Java Spring' }, className: 'tech-node' },
+  { id: 'python', position: { x: offset_x, y: offset_y * 2 }, data: { label: 'Python' }, className: 'tech-node' },
   {
     id: 'description_back',
     type: 'textNode',
-    position: { x: offset_x * 4, y: offset_y*2 }, // Ajustado un poco en Y para centrar visualmente
+    position: { x: offset_x * 4.5, y: offset_y * 2 - 20 },
     data: {
-      title: 'Resumen de Back',
-      desenlace:
-        'Pero dichas experiencias dejaron un conocimiento invaluable cada fallo un nuevo aprendizaje. Como comprension de Orders Beans, Como se crean las clases java en precompilacion. Buenas practicas con miras en testing, Gestion de errores, Idempotencia y fallos al no conciderarla',
-      label:
-        'Realize investigaciones, Requerimientos tecnicos, Funcionales para implementaciones. Ajustes de JVM para optimizar utiilzacion de recursos conciderando ambiente de kubernetes. Analiziz de errores comunes fallas frecuentes. Hotfixs.',
-      description: ''
+      title: 'Desarrollo Backend',
+      label: 'Optimización de JVM para Kubernetes. Definición de requerimientos técnicos y funcionales para microservicios.',
+      desenlace: 'Implementación de patrones de idempotencia y optimización de recursos.'
     }
   }
 ];
 
 const initialEdges = [
-  { id: 'n1-n2', source: 'n1', target: 'n2', animated: true },
-  { id: 'n2-n3', source: 'n2', target: 'n3' },
-  { id: 'n3-n4', source: 'n3', target: 'n4' }
+  { id: 'e1-2', source: 'n1', target: 'n2', animated: true },
+  { id: 'e2-3', source: 'n2', target: 'n3' },
+  { id: 'e3-4', source: 'n3', target: 'n4' },
+  { id: 'e4-desc', source: 'n4', target: 'description' },
+  { id: 'e-p1', source: 'grpc', target: 'description_protocols' },
+  { id: 'e-p2', source: 'soap', target: 'description_protocols' },
+  { id: 'e-p3', source: 'api_rest', target: 'description_protocols' },
+  { id: 'e-b1', source: 'java_spring', target: 'description_back' },
+  { id: 'e-b2', source: 'python', target: 'description_back' }
 ];
 
 export default function App_flow() {
   const [nodes, setNodes] = useState(initialNodes);
   const [edges, setEdges] = useState(initialEdges);
-  const [open, setOpen] = useState(true); // Control del Popup principal
+  const [open, setOpen] = useState(true);
 
   const nodeTypes = useMemo(() => ({ textNode: LongTextNode }), []);
 
   const onNodesChange = useCallback((changes) => setNodes((nds) => applyNodeChanges(changes, nds)), []);
   const onEdgesChange = useCallback((changes) => setEdges((eds) => applyEdgeChanges(changes, eds)), []);
-  const onConnect = useCallback((params) => setEdges((eds) => addEdge(params, eds)), []);
 
   return (
     <Dialog
       open={open}
       onClose={() => setOpen(false)}
-      fullWidth={true}
-      maxWidth="lg"
+      fullWidth
+      maxWidth="xl" // Cambiado a XL para dar más espacio horizontal
       PaperProps={{
-        sx: { height: '90vh', borderRadius: '12px' }
+        sx: { height: '90vh', borderRadius: '0px', border: '2px solid #000', boxShadow: 'none' }
       }}
     >
-      <DialogTitle sx={{ m: 0, p: 2, fontWeight: 'bold' }}>Visualización del Flujo Técnico</DialogTitle>
+      <DialogTitle sx={{ fontFamily: 'monospace', fontWeight: 'bold', borderBottom: '2px solid #000', bgcolor: '#fff' }}>
+        RoadMap
+      </DialogTitle>
 
-      <DialogContent dividers sx={{ p: 0, overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-        {/* Contenedor del Flow: Importante que tenga flex: 1 */}
-        <Box sx={{ flex: 1, width: '100%', position: 'relative' }}>
+      <DialogContent sx={{ p: 0, bgcolor: '#fafafa' }}>
+        <Box sx={{ width: '100%', height: '100%' }}>
           <ReactFlow
             nodes={nodes}
             edges={edges}
             nodeTypes={nodeTypes}
             onNodesChange={onNodesChange}
             onEdgesChange={onEdgesChange}
-            onConnect={onConnect}
             fitView
-            fitViewOptions={{ padding: 0.2 }} // Esto centra el contenido con aire alrededor
+            fitViewOptions={{ padding: 0.1 }}
+            sx={{
+              '& .tech-node': {
+                background: '#fff',
+                border: '1.5px solid #000',
+                borderRadius: '0px',
+                fontSize: '11px',
+                fontWeight: 'bold',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                width: 120, // Nodos un poco más grandes
+                height: 50,
+                boxShadow: '4px 4px 0px #000'
+              },
+              '& .react-flow__edge-path': {
+                stroke: '#000',
+                strokeWidth: 2
+              }
+            }}
           >
-            <Background color="#f1f1f1" gap={20} />
+            <Background variant="lines" gap={50} color="#e5e5e5" />
             <Controls />
           </ReactFlow>
         </Box>
       </DialogContent>
 
-      <DialogActions>
-        <Button onClick={() => setOpen(false)} variant="contained" color="primary">
-          Cerrar Vista
+      <DialogActions sx={{ p: 2, borderTop: '2px solid #000', bgcolor: '#fff' }}>
+        <Button
+          onClick={() => setOpen(false)}
+          sx={{
+            color: '#000',
+            fontWeight: 'bold',
+            border: '2px solid #000',
+            borderRadius: '0',
+            px: 4,
+            '&:hover': { bgcolor: '#000', color: '#fff' }
+          }}
+        >
+          SALIR
         </Button>
       </DialogActions>
     </Dialog>
