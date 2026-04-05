@@ -27,6 +27,12 @@ const LongTextNode = ({ data }) => {
         </Typography>
         <Box sx={{ height: '1px', bgcolor: '#eee', mb: 1 }} />
         {data.label}
+
+        <Box sx={{ height: '1px', bgcolor: '#eee', mb: 1 }} />
+
+        <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 0.5 }}>
+          {data.desenlace || 'desenlace'}
+        </Typography>
       </div>
       <Handle type="source" position={Position.Bottom} style={{ background: '#555' }} />
     </div>
@@ -34,7 +40,7 @@ const LongTextNode = ({ data }) => {
 };
 
 const offset_x = 120; // Aumentado un poco para mejor espaciado en pantalla grande
-const offset_y = 100;
+const offset_y = 200;
 
 const initialNodes = [
   {
@@ -69,17 +75,62 @@ const initialNodes = [
       title: 'Resumen de Configuración',
       label:
         'Gestione permisos y roles en IAM para permitir la conexion con mi cluster MSK, Utilize una EC2 como proxy por problemas en las politicas de seguridad. Ademas de configurar un MSK Kafka para las pruebas iniciales conectandome al mismo atraves de CLI para pruebas',
-      description: 'Detalles técnicos del flujo de Kafka.'
+      description: 'Detalles técnicos del flujo de Kafka.',
+      desenlace:
+        'Comprender de forma mas global el CI/CD , Como opera la nube y buenas cosas practicas a conciderar durante el desarrolo como importancia de logs mas verbosos para detectar que etapa de conexion fallaba en mi MSK.'
     }
   },
   {
     id: 'java_spring',
-    position: { x: 0, y: offset_y },
+    position: { x: offset_x * 0, y: offset_y },
     data: {
       label: 'Java Springboot',
       description: 'Desarrollo de Microservicios distribuidos con Java.'
     },
-    style: { width: 120, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
+    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
+  },
+  {
+    id: 'grpc',
+    position: { x: offset_x, y: offset_y },
+    data: {
+      label: 'Grpc',
+      description:
+        'Integracion de Microservicios comunicandose atraves de protocolo Grpc en sistema distribuido con distintos framework en distintos lenguajes.'
+    },
+    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
+  },
+  {
+    id: 'api_rest',
+    position: { x: offset_x * 3, y: offset_y },
+    data: {
+      label: 'Api Rest',
+      description:
+        'Integracion de protocolo Rest para comunicacion entre front asi como entre Microservicios principalmente entre sistemas legacy y nuevos desarrollos.'
+    },
+    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
+  },
+  {
+    id: 'soap',
+    position: { x: offset_x * 2, y: offset_y },
+    data: {
+      label: 'SOAP',
+      description:
+        'Integracion de SOAP para comunicacion con sistemas externos gubernamenteles como ARCA Facturacion electronica incluyendo gestion de CMS, PrivateKey, Certificados, JAX.'
+    },
+    style: { width: 80, height: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '5px' }
+  },
+  {
+    id: 'description_protocols',
+    type: 'textNode',
+    position: { x: offset_x * 4, y: offset_y }, // Ajustado un poco en Y para centrar visualmente
+    data: {
+      title: 'Resumen de Protocolos',
+      desenlace:
+        'Pero dichas experiencias dejaron un conocimiento invaluable cada fallo un nuevo aprendizaje. Como comprension de Orders Beans, Como se crean las clases java en precompilacion. Gestion de errores, Idempotencia y fallos al no conciderarla',
+      label:
+        'Realize investigaciones de mejor abordaje para los nuevos desarrollos, Asi como implementacion de los mismos teniendo en cuenta la criticidad de dichos MS. Fue un reto su comprension verificacion de errores y casos de uso. El mayor reto diria que fue SOAP por su verboso al inicio, Configuracion del JAX , Nivel de importancia puesto que es utilizado para interactuar con entes criticos como el gubernamental.',
+      description: 'Detalles técnicos del flujo de Kafka.'
+    }
   }
 ];
 
