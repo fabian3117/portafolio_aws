@@ -10,8 +10,7 @@ import ButtonBase from '@mui/material/ButtonBase';
 
 // @project
 import { generateFocusVisibleStyles } from '@/utils/CommonFocusStyle';
-import LogoMain from './LogoMain';
-import LogoIcon from './LogoIcon';
+import TextToSvgComponent from '@/components/TextToSvgComponent';
 
 /***************************  MAIN - LOGO  ***************************/
 
@@ -26,7 +25,8 @@ export default function LogoSection({ isIcon, sx, to }) {
         sx={{ ...sx, display: 'block', '&:focus-visible': generateFocusVisibleStyles(palette.primary.main) }}
         aria-label="logo"
       >
-        {isIcon ? <LogoIcon /> : <LogoMain />}
+        <TextToSvgComponent width="50px" height="100px" />
+        {/*{isIcon ?  : <TextToSvgComponent width="10" height="10"  />}*/}
       </ButtonBase>
     </NextLink>
   );
