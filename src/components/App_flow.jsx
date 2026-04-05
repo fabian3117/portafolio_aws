@@ -10,13 +10,13 @@ const LongTextNode = ({ data }) => {
   return (
     <div
       style={{
-        padding: '24px', // Más aire interno
+        padding: '24px',
         borderRadius: '2px',
         background: '#fff',
         border: '1.5px solid #000',
-        width: '340px', // Un poco más ancha para mejor lectura
+        width: '340px',
         color: '#000',
-        boxShadow: '6px 6px 0px #000' // Sombra más marcada
+        boxShadow: '6px 6px 0px #000'
       }}
     >
       <Handle type="target" position={Position.Left} style={{ background: '#000', width: '8px', height: '8px' }} />
@@ -44,20 +44,19 @@ const LongTextNode = ({ data }) => {
   );
 };
 
-// Espaciado global aumentado
 const offset_x = 160;
-const offset_y = 180;
+const offset_y = 220; // Aumentado ligeramente para dar aire entre filas
 
 const initialNodes = [
-  // Fila 1: Cloud
+  // Fila 1: Cloud (Alineada en Y: -95 para centrar la caja de 240px con el nodo de 50px)
   { id: 'n1', position: { x: 0, y: 0 }, data: { label: 'IAM' }, className: 'tech-node' },
   { id: 'n2', position: { x: offset_x, y: 0 }, data: { label: 'EC2' }, className: 'tech-node' },
   { id: 'n3', position: { x: offset_x * 2, y: 0 }, data: { label: 'Float manager' }, className: 'tech-node' },
-  { id: 'n4', position: { x: offset_x * 3, y: 0 }, data: { label: 'MSK' }, className: 'tech-node' },
+  { id: 'n4', position: { x: offset_x * 3, y: 0 }, data: { label: 'MSK Kafka' }, className: 'tech-node' },
   {
     id: 'description',
     type: 'textNode',
-    position: { x: offset_x * 4.5, y: -40 }, // Más alejado a la derecha
+    position: { x: offset_x * 5.5, y: -95 }, // Alineado al centro
     data: {
       title: 'Infraestructura Cloud',
       label: 'Configuración de permisos IAM y MSK Kafka. Implementación de EC2 como proxy para bypass de políticas de seguridad.',
@@ -65,14 +64,16 @@ const initialNodes = [
     }
   },
 
-  // Fila 2: Protocolos
+  // Fila 2: Protocolos (Alineada en Y: offset_y - 95)
   { id: 'grpc', position: { x: 0, y: offset_y }, data: { label: 'gRPC' }, className: 'tech-node' },
   { id: 'soap', position: { x: offset_x, y: offset_y }, data: { label: 'SOAP' }, className: 'tech-node' },
   { id: 'api_rest', position: { x: offset_x * 2, y: offset_y }, data: { label: 'API REST' }, className: 'tech-node' },
+  { id: 'kafka', position: { x: offset_x * 3, y: offset_y }, data: { label: 'Kafka' }, className: 'tech-node' },
+  { id: 'redis', position: { x: offset_x * 4, y: offset_y }, data: { label: 'Redis' }, className: 'tech-node' },
   {
     id: 'description_protocols',
     type: 'textNode',
-    position: { x: offset_x * 4.5, y: offset_y - 20 },
+    position: { x: offset_x * 5.5, y: offset_y - 95 }, // Alineado al centro
     data: {
       title: 'Protocolos de Comunicación',
       label: 'Abordaje de sistemas distribuidos multi-lenguaje. Integración crítica con entes gubernamentales vía SOAP/JAX.',
@@ -80,13 +81,13 @@ const initialNodes = [
     }
   },
 
-  // Fila 3: Backend
+  // Fila 3: Backend (Alineada en Y: offset_y*2 - 95)
   { id: 'java_spring', position: { x: 0, y: offset_y * 2 }, data: { label: 'Java Spring' }, className: 'tech-node' },
   { id: 'python', position: { x: offset_x, y: offset_y * 2 }, data: { label: 'Python' }, className: 'tech-node' },
   {
     id: 'description_back',
     type: 'textNode',
-    position: { x: offset_x * 4.5, y: offset_y * 2 - 20 },
+    position: { x: offset_x * 5.5, y: offset_y * 2 - 95 }, // Alineado al centro
     data: {
       title: 'Desarrollo Backend',
       label: 'Optimización de JVM para Kubernetes. Definición de requerimientos técnicos y funcionales para microservicios.',
@@ -103,6 +104,8 @@ const initialEdges = [
   { id: 'e-p1', source: 'grpc', target: 'description_protocols' },
   { id: 'e-p2', source: 'soap', target: 'description_protocols' },
   { id: 'e-p3', source: 'api_rest', target: 'description_protocols' },
+  { id: 'e-p4', source: 'kafka', target: 'description_protocols' }, // Nueva conexión
+  { id: 'e-p5', source: 'redis', target: 'description_protocols' }, // Nueva conexión
   { id: 'e-b1', source: 'java_spring', target: 'description_back' },
   { id: 'e-b2', source: 'python', target: 'description_back' }
 ];
@@ -122,7 +125,7 @@ export default function App_flow() {
       open={open}
       onClose={() => setOpen(false)}
       fullWidth
-      maxWidth="xl" // Cambiado a XL para dar más espacio horizontal
+      maxWidth="xl"
       PaperProps={{
         sx: { height: '90vh', borderRadius: '0px', border: '2px solid #000', boxShadow: 'none' }
       }}
@@ -151,7 +154,7 @@ export default function App_flow() {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                width: 120, // Nodos un poco más grandes
+                width: 120,
                 height: 50,
                 boxShadow: '4px 4px 0px #000'
               },
