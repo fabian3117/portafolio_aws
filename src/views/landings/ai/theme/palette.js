@@ -46,9 +46,52 @@ export function buildPalette() {
     }
   };
 
+  // Dark palette - inverted colors for dark mode
+  const textPrimaryDark = '#E6E8EE';
+  const textSecondaryDark = '#B7C8DB';
+  const dividerDark = '#42474E';
+
+  const darkPalette = {
+    primary: {
+      lighter: '#001D31', // inverted from darker light
+      light: '#004B73', // inverted from dark light
+      main: '#92CCFF', // lighter version for dark
+      dark: '#CCE5FF', // lightest for dark
+      darker: '#D9EEFF' // most light for dark bg
+    },
+    secondary: {
+      lighter: '#0B1D2B',
+      light: '#384858',
+      main: '#B7C8DB',
+      dark: '#D3E4F8',
+      darker: '#E6EBF0'
+    },
+    grey: {
+      50: '#121212', // darkest - surface
+      100: '#1A1C1E', // surface container low
+      200: '#242830', // surface container
+      300: '#2E3238', // surface container high
+      400: '#383C44', // surface container highest
+      500: '#42474E', // surface dim
+      600: '#52595F', // outline variant
+      700: '#72787E', // outline
+      800: textSecondaryDark, // on surface variant
+      900: textPrimaryDark // on surface
+    },
+    text: {
+      primary: textPrimaryDark,
+      secondary: textSecondaryDark
+    },
+    divider: dividerDark,
+    background: {
+      default: '#0A0A0A'
+    }
+  };
+
   const commonColor = { common: { black: '#000', white: '#fff' } };
 
   const extendedLight = extendPaletteWithChannels(lightPalette);
+  const extendedDark = extendPaletteWithChannels(darkPalette);
   const extendedCommon = extendPaletteWithChannels(commonColor);
 
   return {
@@ -56,6 +99,11 @@ export function buildPalette() {
       mode: 'light',
       ...extendedCommon,
       ...extendedLight
+    },
+    dark: {
+      mode: 'dark',
+      ...extendedCommon,
+      ...extendedDark
     }
   };
 }
