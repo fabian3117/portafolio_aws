@@ -1,9 +1,9 @@
 {
-  "name": "saasable-ui-free",
+  "name": "portafolio",
   "version": "2.0.0",
   "author": {
     "email": "fabian3117@frba.utn.edu.ar",
-    "name": "Fesderico Gonzalez"
+    "name": "Federico Gonzalez"
   },
   "scripts": {
     "dev": "next dev",

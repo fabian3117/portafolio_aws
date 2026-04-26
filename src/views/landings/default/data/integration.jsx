@@ -4,7 +4,7 @@ import { DOCS_URL } from '@/path';
 
 export const integration = {
   headLine: 'Tailored for Every Industry',
-  captionLine: 'From Project Management to AI, see how our UI Kit helps you build SaaS applications tailored for a variety of industries.',
+  captionLine: 'From Project Management to AI, see how our UI Kit helps you build Software applications tailored for a variety of industries.',
   primaryBtn: {
     children: 'Documentation',
     startIcon: <SvgIcon name="tabler-help" color="background.default" />,

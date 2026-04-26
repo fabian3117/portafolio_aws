@@ -7,7 +7,7 @@ export const blog = {
     {
       animationDelay: 0.3,
       image: '/assets/images/blog/blog11.png',
-      caption: 'The power of SaaS and how it can revolutionize.',
+      caption: 'The power of Software and how it can revolutionize.',
       link,
       profile: { avatar: '/assets/images/user/avatar1.png', name: 'Tricia Wolf', role: 'Direct Optimization Executive' }
     },

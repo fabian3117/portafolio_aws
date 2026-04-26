@@ -82,7 +82,13 @@ function MenuDrawer({ item, menuTextColor }) {
           <ListItemText primary={item.title} slotProps={{ primary: { variant: 'caption2', color: menuTextColor || 'text.primary' } }} />
         </ListItemButton>
       ) : (
-        <ExpanedList item={item} menuTextColor={menuTextColor} />
+        <ExpanedList
+          item={item}
+          menuTextColor={menuTextColor}
+          onClick={() => {
+            console.log('F');
+          }}
+        />
       )}
     </>
   );
@@ -153,7 +159,7 @@ export function NavMenuDrawer({ navItems, menuTextColor }) {
   return (
     <List>
       {navItems.map((item, index) => (
-        <MenuDrawer key={index} {...{ item, menuTextColor }} />
+        <MenuDrawer key={index} {...{ item, menuTextColor }}/>
       ))}
     </List>
   );

@@ -34,10 +34,10 @@ import { SECTION_COMMON_PY } from '@/utils/constant';
 /**
  *
  * Demos:
- * - [Pricing9](https://www.saasable.io/blocks/pricing/pricing9)
+ * - [Pricing9](#/blocks/pricing/pricing9)
  *
  * API
- * - [Pricing9 API](https://phoenixcoded.gitbook.io/saasable/ui-kit/development/components/pricing/pricing9#props-details)
+ * - [Pricing9 API](#/ui-kit/development/components/pricing/pricing9#props-details)
  */
 
 export default function Pricing9({ heading, caption, features, plans }) {

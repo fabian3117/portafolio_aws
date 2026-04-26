@@ -9,7 +9,7 @@ const imagePrefix = '/assets/images/presentation';
 
 const data = {
   heading: 'Customizable Building Blocks',
-  description: 'Kickstart your SaaS landing page design with pre-designed templates featuring versatile components.',
+  description: 'Kickstart your Software landing page design with pre-designed templates featuring versatile components.',
   primaryBtn: { children: 'Explore all Blocks', href: SECTION_PATH },
   sections: [
     {
