@@ -73,7 +73,7 @@ export const feature5 = {
 
 export const feature20 = {
   heading: 'Skills ',
-  caption: 'Ready to transform your SaaS designs with one powerful UI Kit?',
+  caption: 'Ready to transform your Software designs with one powerful UI Kit?',
   actionBtn: { children: 'ssBuy Now', href: BUY_NOW_URL, ...linkProps },
   secondaryBtn: { children: 'Explore Blocks', href: SECTION_PATH },
   features: [
@@ -114,12 +114,12 @@ export const feature20 = {
 
 export const feature21 = {
   heading: `Design Faster, Smarter with ${branding.brandName} Figma`,
-  caption: 'Unlock Figma’s advanced tools for streamlined, scalable, and responsive SaaS UI design.',
+  caption: 'Unlock Figma’s advanced tools for streamlined, scalable, and responsive Software UI design.',
   image: '/assets/images/graphics/ai/desktop1-light.svg',
   primaryBtn: { children: 'Free Figma', href: 'https://www.figma.com/community/file/1425095061180549847', ...linkProps },
   secondaryBtn: {
     children: 'Preview Pro Figma',
-    href: 'https://www.figma.com/design/mlkXfeqxUKqIo0GQhPBqPb/SaasAble---UI-Kit---Preview-only?node-id=11-1833&t=JBHOIIEuYZpmN6v8-1',
+    href: 'https://www.figma.com/design/mlkXfeqxUKqIo0GQhPBqPb/Portafolio---UI-Kit---Preview-only?node-id=11-1833&t=JBHOIIEuYZpmN6v8-1',
     ...linkProps
   },
   features: [
@@ -196,7 +196,7 @@ export const feature = {
     },
     {
       title: 'Check Out Our Pricing Plan',
-      content: 'Choose the plan that aligns with your SaaS product requirements.',
+      content: 'Choose the plan that aligns with your Software product requirements.',
       actionBtn: { children: 'Pricing Plan', href: BUY_NOW_URL, ...linkProps }
     }
   ]
@@ -277,7 +277,7 @@ export const feature18 = {
         'Hasta la puesta en marcha de los mismos.\n\r ' +
         'Entre los mas destacable fue realizacion de adapter de pagos con escalabilidad para distintos SDK asi como integracion SOAP con el servicio de ARCA, Los mismos contaron con integracion de Kafka  (MSK AWS), Grpc ,Documentacion utilizando StringDoc , Swagger.Testing.' +
         'Modificacion de parametros de la JVM para ajustar el heap a los requerimientos de kafka',
-      image: '/assets/images/graphics/default/admin-dashboard.png',
+      image: '/assets/images/graphics/default/skill_java.png',
       list: [
         { primary: 'Java' },
         { primary: 'Programacion distribuida' },
@@ -304,7 +304,7 @@ export const feature18 = {
       title2: 'Mantenimiento de sistemas existentes',
       description:
         'Me desembolvi manteniendo sistemas existentes en python donde tenian la criticidad de ser servicios de recurrencias, Fiscales, Flujo de clientes. Realizando fix de fallos producto de deuda tecnica asi como actualizaciones de librerias en casos concretos.',
-      image: '/assets/images/graphics/default/admin-dashboard-2.png',
+      image: '/assets/images/graphics/default/skill_python.png',
       list: [
         { primary: 'Flask' },
         { primary: 'Unicorn' },
@@ -338,7 +338,7 @@ export const feature18 = {
       title2: 'Experiencia de dev en cloud.',
       description: 'Si bien mi area es el desarrollo por distintas circunstancias realize tareas en Cloud de AWS. Configuracion de clouster MSK , Configuraciones en EC2 para conexion  clouster MSK bloqueado externamente por politicas de seguridad.' +
         'Creacion de ApiGateway lamdas',
-      image: '/assets/images/graphics/default/admin-dashboard.png',
+      image: '/assets/images/graphics/default/skill_cloud.png',
       list: [
         { primary: 'IAM' },
         { primary: 'MSK' },

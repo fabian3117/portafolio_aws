@@ -10,8 +10,8 @@ const data = {
   defaultExpanded: 'Fees & Charges',
   faqList: [
     {
-      question: `Is ${branding.brandName} only for SaaS web apps?`,
-      answer: `While ${branding.brandName} is designed with SaaS applications in mind, it’s not limited to SaaS products. ${branding.brandName} is multipurpose and can be used for a variety of websites and applications, whether it’s for an agency, digital product, CRM, blog, AI platform, or any other system. ${branding.brandName} is versatile and adaptable to fit any use case, SaaS or not. It’s built for all types of projects!`,
+      question: `Is ${branding.brandName} only for Software web apps?`,
+      answer: `While ${branding.brandName} is designed with Software applications in mind, it’s not limited to Software products. ${branding.brandName} is multipurpose and can be used for a variety of websites and applications, whether it’s for an agency, digital product, CRM, blog, AI platform, or any other system. ${branding.brandName} is versatile and adaptable to fit any use case, Software or not. It’s built for all types of projects!`,
       category: 'General'
     },
     {

@@ -29,7 +29,7 @@ import { SECTION_COMMON_PY } from '@/utils/constant';
 /**
  *
  * Demos:
- * - [Footer7](https://www.saasable.io/blocks/footer/footer7)
+ * - [Footer7](#/blocks/footer/footer7)
  */
 
 const linkProps = { target: '_blank', rel: 'noopener noreferrer' };
@@ -49,7 +49,7 @@ const data = [
       },
       {
         label: 'Blog',
-        link: { href: 'https://blog.saasable.io/', ...linkProps }
+        link: { href: '#/', ...linkProps }
       },
       {
         label: 'Refund Policy',
@@ -64,11 +64,11 @@ const data = [
     menu: [
       {
         label: 'Pricing',
-        link: { href: 'https://mui.com/store/items/saasable-multipurpose-ui-kit-and-dashboard/', ...linkProps }
+        link: { href: 'https://mui.com/store/items/portafolio-multipurpose-ui-kit-and-dashboard/', ...linkProps }
       },
       {
         label: 'FAQs',
-        link: { href: 'https://phoenixcoded.gitbook.io/saasable/faq', ...linkProps }
+        link: { href: '#/faq', ...linkProps }
       },
       {
         label: 'Support',
@@ -90,15 +90,15 @@ const data = [
     title: 'Company',
     menu: [
       {
-        label: 'Why Phoenixcoded?',
+        label: 'Why Federico Gonzalez?',
         link: {
-          href: 'https://blog.saasable.io/a-decade-of-expertise-the-phoenixcoded-story-and-why-you-should-trust-us',
+          href: '#/a-decade-of-expertise-the-federicogonzalez-story-and-why-you-should-trust-us',
           ...linkProps
         }
       },
       {
         label: 'About',
-        link: { href: 'https://saasable.io/about', ...linkProps }
+        link: { href: 'https://portafolio.io/about', ...linkProps }
       },
       {
         label: 'Contact Us',

@@ -18,16 +18,17 @@ import Logo from '@/components/logo';
 import { MenuPopper, NavMenu, NavMenuDrawer, NavPrimaryButton, NavSecondaryButton } from '@/components/navbar';
 import SvgIcon from '@/components/SvgIcon';
 import { withAlpha } from '@/utils/colorUtils';
+import DarkModeToggle from '@/components/DarkModeToggle';
 
 /***************************  NAVBAR - CONTENT 10  ***************************/
 
 /**
  *
  * Demos:
- * - [NavbarContent10](https://www.saasable.io/blocks/navbar/navbar10)
+ * - [NavbarContent10](#/blocks/navbar/navbar10)
  *
  * API:
- * - [NavbarContent10 API](https://phoenixcoded.gitbook.io/saasable/ui-kit/development/components/navbar/navbar-content/navbarcontent10#props-details)
+ * - [NavbarContent10 API](#/ui-kit/development/components/navbar/navbar-content/navbarcontent10#props-details)
  */
 
 export default function NavbarContent10({ landingBaseUrl, navItems, primaryBtn, secondaryBtn, animated }) {
@@ -44,7 +45,8 @@ export default function NavbarContent10({ landingBaseUrl, navItems, primaryBtn, 
           <NavMenu {...{ navItems }} />
         </Box>
       )}
-      <Stack direction="row" sx={{ gap: { xs: 1, md: 1.5 } }}>
+      <Stack direction="row" sx={{ alignItems: 'center', gap: { xs: 1, md: 1.5 } }}>
+        <DarkModeToggle />
         {!downSM && (
           <>
             <NavSecondaryButton {...secondaryBtn} />

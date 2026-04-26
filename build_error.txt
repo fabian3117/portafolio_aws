@@ -1,0 +1,604 @@
+
+> portafolio@2.0.0 build
+> next build
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/fgonzalez/propio/saasable-ui/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/fgonzalez/propio/saasable-ui/uikit/react/package-lock.json
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 17 errors:
+./uikit/react/src/views/landings/default/data/feature.js:4:1
+Export ADMIN_PATH doesn't exist in target module
+[0m [90m 2 |[39m [36mimport[39m branding [36mfrom[39m [32m'@/branding.json'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { [33mIconType[39m } [36mfrom[39m [32m'@/enum'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m { [33mSECTION_PATH[39m[33m,[39m [33mBUY_NOW_URL[39m[33m,[39m [33mADMIN_PATH[39m[33m,[39m [33mDOCS_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mconst[39m linkProps [33m=[39m { target[33m:[39m [32m'_blank'[39m[33m,[39m rel[33m:[39m [32m'noopener noreferrer'[39m }[33m;[39m
+ [90m 7 |[39m[0m
+
+The export ADMIN_PATH was not found in module [project]/uikit/react/src/path.js [app-client] (ecmascript).
+Did you mean to import PAGE_PATH?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/feature.js
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/feature.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/feature.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/feature.js:4:1
+Export ADMIN_PATH doesn't exist in target module
+[0m [90m 2 |[39m [36mimport[39m branding [36mfrom[39m [32m'@/branding.json'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { [33mIconType[39m } [36mfrom[39m [32m'@/enum'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m { [33mSECTION_PATH[39m[33m,[39m [33mBUY_NOW_URL[39m[33m,[39m [33mADMIN_PATH[39m[33m,[39m [33mDOCS_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mconst[39m linkProps [33m=[39m { target[33m:[39m [32m'_blank'[39m[33m,[39m rel[33m:[39m [32m'noopener noreferrer'[39m }[33m;[39m
+ [90m 7 |[39m[0m
+
+The export ADMIN_PATH was not found in module [project]/uikit/react/src/path.js [app-rsc] (ecmascript).
+Did you mean to import PAGE_PATH?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/feature.js
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/feature.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/feature.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/feature.js:4:1
+Export ADMIN_PATH doesn't exist in target module
+[0m [90m 2 |[39m [36mimport[39m branding [36mfrom[39m [32m'@/branding.json'[39m[33m;[39m
+ [90m 3 |[39m [36mimport[39m { [33mIconType[39m } [36mfrom[39m [32m'@/enum'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 4 |[39m [36mimport[39m { [33mSECTION_PATH[39m[33m,[39m [33mBUY_NOW_URL[39m[33m,[39m [33mADMIN_PATH[39m[33m,[39m [33mDOCS_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 5 |[39m
+ [90m 6 |[39m [36mconst[39m linkProps [33m=[39m { target[33m:[39m [32m'_blank'[39m[33m,[39m rel[33m:[39m [32m'noopener noreferrer'[39m }[33m;[39m
+ [90m 7 |[39m[0m
+
+The export ADMIN_PATH was not found in module [project]/uikit/react/src/path.js [app-ssr] (ecmascript).
+Did you mean to import PAGE_PATH?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/feature.js
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/feature.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/feature.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/blocks/footer/Footer7.jsx:24:1
+Export DOCS_URL doesn't exist in target module
+[0m [90m 22 |[39m
+ [90m 23 |[39m [36mimport[39m { [33mCopyrightType[39m } [36mfrom[39m [32m'@/enum'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 24 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 25 |[39m [36mimport[39m { [33mSECTION_COMMON_PY[39m } [36mfrom[39m [32m'@/utils/constant'[39m[33m;[39m
+ [90m 26 |[39m
+ [90m 27 |[39m [90m/***************************  FOOTER - 7 DATA  ***************************/[39m[0m
+
+The export DOCS_URL was not found in module [project]/uikit/react/src/path.js [app-client] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/blocks/footer/Footer7.jsx
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/blocks/footer/Footer7.jsx:24:1
+Export DOCS_URL doesn't exist in target module
+[0m [90m 22 |[39m
+ [90m 23 |[39m [36mimport[39m { [33mCopyrightType[39m } [36mfrom[39m [32m'@/enum'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 24 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 25 |[39m [36mimport[39m { [33mSECTION_COMMON_PY[39m } [36mfrom[39m [32m'@/utils/constant'[39m[33m;[39m
+ [90m 26 |[39m
+ [90m 27 |[39m [90m/***************************  FOOTER - 7 DATA  ***************************/[39m[0m
+
+The export DOCS_URL was not found in module [project]/uikit/react/src/path.js [app-ssr] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/blocks/footer/Footer7.jsx
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/components/footer/Sitemap.jsx:17:1
+Export DOCS_URL doesn't exist in target module
+[0m [90m 15 |[39m [90m// @project[39m
+ [90m 16 |[39m [36mimport[39m branding [36mfrom[39m [32m'@/branding.json'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 18 |[39m [36mimport[39m { generateFocusVisibleStyles } [36mfrom[39m [32m'@/utils/CommonFocusStyle'[39m[33m;[39m
+ [90m 19 |[39m
+ [90m 20 |[39m [90m/***************************  SITEMAP - DATA  ***************************/[39m[0m
+
+The export DOCS_URL was not found in module [project]/uikit/react/src/path.js [app-client] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component Browser]
+    ./uikit/react/src/components/footer/index.js [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component SSR]
+    ./uikit/react/src/components/footer/index.js [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+
+./uikit/react/src/components/footer/Sitemap.jsx:17:1
+Export DOCS_URL doesn't exist in target module
+[0m [90m 15 |[39m [90m// @project[39m
+ [90m 16 |[39m [36mimport[39m branding [36mfrom[39m [32m'@/branding.json'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 18 |[39m [36mimport[39m { generateFocusVisibleStyles } [36mfrom[39m [32m'@/utils/CommonFocusStyle'[39m[33m;[39m
+ [90m 19 |[39m
+ [90m 20 |[39m [90m/***************************  SITEMAP - DATA  ***************************/[39m[0m
+
+The export DOCS_URL was not found in module [project]/uikit/react/src/path.js [app-ssr] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component Browser]
+    ./uikit/react/src/components/footer/index.js [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component SSR]
+    ./uikit/react/src/components/footer/index.js [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/integration.jsx:3:1
+Export DOCS_URL doesn't exist in target module
+[0m [90m 1 |[39m [90m// @project[39m
+ [90m 2 |[39m [36mimport[39m [33mSvgIcon[39m [36mfrom[39m [32m'@/components/SvgIcon'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m { [33mDOCS_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mexport[39m [36mconst[39m integration [33m=[39m {
+ [90m 6 |[39m   headLine[33m:[39m [32m'Tailored for Every Industry'[39m[33m,[39m[0m
+
+The export DOCS_URL was not found in module [project]/uikit/react/src/path.js [app-client] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/integration.jsx
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/integration.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/integration.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/integration.jsx:3:1
+Export DOCS_URL doesn't exist in target module
+[0m [90m 1 |[39m [90m// @project[39m
+ [90m 2 |[39m [36mimport[39m [33mSvgIcon[39m [36mfrom[39m [32m'@/components/SvgIcon'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m { [33mDOCS_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mexport[39m [36mconst[39m integration [33m=[39m {
+ [90m 6 |[39m   headLine[33m:[39m [32m'Tailored for Every Industry'[39m[33m,[39m[0m
+
+The export DOCS_URL was not found in module [project]/uikit/react/src/path.js [app-rsc] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/integration.jsx
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/integration.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/integration.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/integration.jsx:3:1
+Export DOCS_URL doesn't exist in target module
+[0m [90m 1 |[39m [90m// @project[39m
+ [90m 2 |[39m [36mimport[39m [33mSvgIcon[39m [36mfrom[39m [32m'@/components/SvgIcon'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mimport[39m { [33mDOCS_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 4 |[39m
+ [90m 5 |[39m [36mexport[39m [36mconst[39m integration [33m=[39m {
+ [90m 6 |[39m   headLine[33m:[39m [32m'Tailored for Every Industry'[39m[33m,[39m[0m
+
+The export DOCS_URL was not found in module [project]/uikit/react/src/path.js [app-ssr] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/integration.jsx
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/integration.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/integration.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/blocks/footer/Footer7.jsx:24:1
+Export FREEBIES_URL doesn't exist in target module
+[0m [90m 22 |[39m
+ [90m 23 |[39m [36mimport[39m { [33mCopyrightType[39m } [36mfrom[39m [32m'@/enum'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 24 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 25 |[39m [36mimport[39m { [33mSECTION_COMMON_PY[39m } [36mfrom[39m [32m'@/utils/constant'[39m[33m;[39m
+ [90m 26 |[39m
+ [90m 27 |[39m [90m/***************************  FOOTER - 7 DATA  ***************************/[39m[0m
+
+The export FREEBIES_URL was not found in module [project]/uikit/react/src/path.js [app-client] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/blocks/footer/Footer7.jsx
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/blocks/footer/Footer7.jsx:24:1
+Export FREEBIES_URL doesn't exist in target module
+[0m [90m 22 |[39m
+ [90m 23 |[39m [36mimport[39m { [33mCopyrightType[39m } [36mfrom[39m [32m'@/enum'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 24 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 25 |[39m [36mimport[39m { [33mSECTION_COMMON_PY[39m } [36mfrom[39m [32m'@/utils/constant'[39m[33m;[39m
+ [90m 26 |[39m
+ [90m 27 |[39m [90m/***************************  FOOTER - 7 DATA  ***************************/[39m[0m
+
+The export FREEBIES_URL was not found in module [project]/uikit/react/src/path.js [app-ssr] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/blocks/footer/Footer7.jsx
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/components/footer/Sitemap.jsx:17:1
+Export FREEBIES_URL doesn't exist in target module
+[0m [90m 15 |[39m [90m// @project[39m
+ [90m 16 |[39m [36mimport[39m branding [36mfrom[39m [32m'@/branding.json'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 18 |[39m [36mimport[39m { generateFocusVisibleStyles } [36mfrom[39m [32m'@/utils/CommonFocusStyle'[39m[33m;[39m
+ [90m 19 |[39m
+ [90m 20 |[39m [90m/***************************  SITEMAP - DATA  ***************************/[39m[0m
+
+The export FREEBIES_URL was not found in module [project]/uikit/react/src/path.js [app-client] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component Browser]
+    ./uikit/react/src/components/footer/index.js [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component SSR]
+    ./uikit/react/src/components/footer/index.js [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+
+./uikit/react/src/components/footer/Sitemap.jsx:17:1
+Export FREEBIES_URL doesn't exist in target module
+[0m [90m 15 |[39m [90m// @project[39m
+ [90m 16 |[39m [36mimport[39m branding [36mfrom[39m [32m'@/branding.json'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 17 |[39m [36mimport[39m { [33mDOCS_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 18 |[39m [36mimport[39m { generateFocusVisibleStyles } [36mfrom[39m [32m'@/utils/CommonFocusStyle'[39m[33m;[39m
+ [90m 19 |[39m
+ [90m 20 |[39m [90m/***************************  SITEMAP - DATA  ***************************/[39m[0m
+
+The export FREEBIES_URL was not found in module [project]/uikit/react/src/path.js [app-ssr] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component Browser]
+    ./uikit/react/src/components/footer/index.js [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component Browser]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/components/footer/Sitemap.jsx [Client Component SSR]
+    ./uikit/react/src/components/footer/index.js [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Client Component SSR]
+    ./uikit/react/src/blocks/footer/Footer7.jsx [Server Component]
+    ./uikit/react/src/app/(common)/blocks/footer/footer7/page.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/pricing.js:2:1
+Export FREEBIES_URL doesn't exist in target module
+[0m [90m 1 |[39m [90m// @project[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { [33mBUY_NOW_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mconst[39m linkProps [33m=[39m { target[33m:[39m [32m'_blank'[39m[33m,[39m rel[33m:[39m [32m'noopener noreferrer'[39m }[33m;[39m
+ [90m 5 |[39m[0m
+
+The export FREEBIES_URL was not found in module [project]/uikit/react/src/path.js [app-client] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/pricing.js
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/pricing.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/pricing.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/pricing.js:2:1
+Export FREEBIES_URL doesn't exist in target module
+[0m [90m 1 |[39m [90m// @project[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { [33mBUY_NOW_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mconst[39m linkProps [33m=[39m { target[33m:[39m [32m'_blank'[39m[33m,[39m rel[33m:[39m [32m'noopener noreferrer'[39m }[33m;[39m
+ [90m 5 |[39m[0m
+
+The export FREEBIES_URL was not found in module [project]/uikit/react/src/path.js [app-rsc] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/pricing.js
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/pricing.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/pricing.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+./uikit/react/src/views/landings/default/data/pricing.js:2:1
+Export FREEBIES_URL doesn't exist in target module
+[0m [90m 1 |[39m [90m// @project[39m
+[31m[1m>[22m[39m[90m 2 |[39m [36mimport[39m { [33mBUY_NOW_URL[39m[33m,[39m [33mFREEBIES_URL[39m } [36mfrom[39m [32m'@/path'[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 3 |[39m
+ [90m 4 |[39m [36mconst[39m linkProps [33m=[39m { target[33m:[39m [32m'_blank'[39m[33m,[39m rel[33m:[39m [32m'noopener noreferrer'[39m }[33m;[39m
+ [90m 5 |[39m[0m
+
+The export FREEBIES_URL was not found in module [project]/uikit/react/src/path.js [app-ssr] (ecmascript).
+Did you mean to import BUY_NOW_URL?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Server Component:
+    ./uikit/react/src/views/landings/default/data/pricing.js
+    ./uikit/react/src/views/landings/default/data/index.js
+    ./uikit/react/src/views/landings/default/contact.jsx
+    ./uikit/react/src/app/(default)/contact/page.jsx
+
+  Client Component Browser:
+    ./uikit/react/src/views/landings/default/data/pricing.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component Browser]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+  Client Component SSR:
+    ./uikit/react/src/views/landings/default/data/pricing.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/data/index.js [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Client Component SSR]
+    ./uikit/react/src/views/landings/default/layout.jsx [Server Component]
+    ./uikit/react/src/app/(default)/layout.jsx [Server Component]
+
+
+    at <unknown> (./uikit/react/src/views/landings/default/data/feature.js:4:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/feature.js:4:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/feature.js:4:1)
+    at <unknown> (./uikit/react/src/blocks/footer/Footer7.jsx:24:1)
+    at <unknown> (./uikit/react/src/blocks/footer/Footer7.jsx:24:1)
+    at <unknown> (./uikit/react/src/components/footer/Sitemap.jsx:17:1)
+    at <unknown> (./uikit/react/src/components/footer/Sitemap.jsx:17:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/integration.jsx:3:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/integration.jsx:3:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/integration.jsx:3:1)
+    at <unknown> (./uikit/react/src/blocks/footer/Footer7.jsx:24:1)
+    at <unknown> (./uikit/react/src/blocks/footer/Footer7.jsx:24:1)
+    at <unknown> (./uikit/react/src/components/footer/Sitemap.jsx:17:1)
+    at <unknown> (./uikit/react/src/components/footer/Sitemap.jsx:17:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/pricing.js:2:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/pricing.js:2:1)
+    at <unknown> (./uikit/react/src/views/landings/default/data/pricing.js:2:1)
